@@ -54,7 +54,7 @@ access are used.
 
 ## What changed
 
-Against Omarchy 4.5.0's `shell/plugins/bar/widgets/Workspaces.qml`:
+Against Omarchy 4.6.0's `shell/plugins/bar/widgets/Workspaces.qml`:
 
 ```diff
 -        onPressed: function() {
@@ -71,10 +71,13 @@ Against Omarchy 4.5.0's `shell/plugins/bar/widgets/Workspaces.qml`:
 Everything else is the upstream file unchanged, so layout glyphs, workspace
 switching, wheel scrolling, and multi-monitor behaviour stay the same.
 
+Because this is a copy, check it against `/usr/share/omarchy/shell/plugins/bar/widgets/Workspaces.qml`
+after each Omarchy upgrade and re-apply this one change if upstream changed.
+
 ## Why not just use a setting?
 
-There isn't a shipped setting for this in Omarchy 4.5.0. Upstream proposals that
-do the same job are still open:
+There isn't a shipped setting for this in Omarchy 4.6.0. Upstream proposals that
+do the same job are still open or were closed without merging:
 
 - [PR #15993 – Add an off switch for the bar's click cycles](https://github.com/omacom/omarchy/pull/15993)
 - [PR #18082 – Add config-lock guards for bar, workspaces, and dock](https://github.com/omacom/omarchy/pull/18082)

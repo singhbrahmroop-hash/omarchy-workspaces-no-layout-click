@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.singhbrahmroop-hash.workspaces-no-layout-click",
   "name": "Workspaces (no layout click)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "singhbrahmroop-hash",
   "description": "Omarchy workspace indicators, with the active workspace no longer changing layout when clicked.",
   "kinds": [
